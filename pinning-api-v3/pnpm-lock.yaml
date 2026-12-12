@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       pinata:
-        specifier: ^2.7.0
-        version: 2.7.0
+        specifier: ^2.8.0
+        version: 2.8.0
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^4.20260702.1
@@ -1314,8 +1314,8 @@ packages:
     resolution: {integrity: sha512-5gTmgEY/sqK6gFXLIsQNH19lWb4ebPDLA4SdLP7dsWkIXHWlG66oPuVvXSGFPppYZz8ZDZq0dYYrbHfBCVUb1Q==}
     engines: {node: '>=12'}
 
-  pinata@2.7.0:
-    resolution: {integrity: sha512-S5Nr4+XJpkX5AJg+cI0cK2we3k3hY4Cx0xoAL5+aPADO19NY3Z3a/bEqLoXUrcFlk20kdXBe8Mvhu7RQkigmew==}
+  pinata@2.8.0:
+    resolution: {integrity: sha512-R/zNREmi6Lme4GyqYXhWk04Jel4klEPTKMNsZFBCwy/5pa2jYbdWl24sTwwueEDiBzvgV37egJ1QTHcAqRJkvQ==}
     engines: {node: '>=20'}
     peerDependencies:
       react: '>=16.8.0'
@@ -2441,7 +2441,7 @@ snapshots:
 
   picomatch@4.0.3: {}
 
-  pinata@2.7.0: {}
+  pinata@2.8.0: {}
 
   postcss@8.5.6:
     dependencies:
