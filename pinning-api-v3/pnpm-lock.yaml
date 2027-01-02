@@ -28,14 +28,14 @@ importers:
         specifier: ^0.28.2
         version: 0.28.2
       tsx:
-        specifier: ^4.23.15
-        version: 4.23.15
+        specifier: ^4.23.16
+        version: 4.23.16
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
       vitest:
         specifier: ^4.0.8
-        version: 4.0.8(@types/node@26.6.11)(@vitest/ui@4.0.8)(tsx@4.23.15)
+        version: 4.0.8(@types/node@26.6.11)(@vitest/ui@4.0.8)(tsx@4.23.16)
       wrangler:
         specifier: ^4.172.1
         version: 4.172.1(@types/node@26.6.11)(vitest@4.0.8)
@@ -1239,8 +1239,8 @@ packages:
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
-  tsx@4.23.15:
-    resolution: {integrity: sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw==}
+  tsx@4.23.16:
+    resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -1418,7 +1418,7 @@ snapshots:
       dotenv: 16.3.1
       undici: 7.30.2
     optionalDependencies:
-      vitest: 4.0.8(@types/node@26.6.11)(@vitest/ui@4.0.8)(tsx@4.23.15)
+      vitest: 4.0.8(@types/node@26.6.11)(@vitest/ui@4.0.8)(tsx@4.23.16)
 
   '@cspotcode/source-map-support@0.8.1':
     dependencies:
@@ -1889,13 +1889,13 @@ snapshots:
       chai: 6.2.1
       tinyrainbow: 3.0.3
 
-  '@vitest/mocker@4.0.8(vite@7.2.2(@types/node@26.6.11)(tsx@4.23.15))':
+  '@vitest/mocker@4.0.8(vite@7.2.2(@types/node@26.6.11)(tsx@4.23.16))':
     dependencies:
       '@vitest/spy': 4.0.8
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.2.2(@types/node@26.6.11)(tsx@4.23.15)
+      vite: 7.2.2(@types/node@26.6.11)(tsx@4.23.16)
 
   '@vitest/pretty-format@4.0.8':
     dependencies:
@@ -1923,7 +1923,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.15
       tinyrainbow: 3.0.3
-      vitest: 4.0.8(@types/node@26.6.11)(@vitest/ui@4.0.8)(tsx@4.23.15)
+      vitest: 4.0.8(@types/node@26.6.11)(@vitest/ui@4.0.8)(tsx@4.23.16)
 
   '@vitest/utils@4.0.8':
     dependencies:
@@ -2291,7 +2291,7 @@ snapshots:
   tslib@2.9.1:
     optional: true
 
-  tsx@4.23.15:
+  tsx@4.23.16:
     dependencies:
       esbuild: 0.28.2
     optionalDependencies:
@@ -2330,7 +2330,7 @@ snapshots:
     dependencies:
       pathe: 2.0.3
 
-  vite@7.2.2(@types/node@26.6.11)(tsx@4.23.15):
+  vite@7.2.2(@types/node@26.6.11)(tsx@4.23.16):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.3)
@@ -2341,12 +2341,12 @@ snapshots:
     optionalDependencies:
       '@types/node': 26.6.11
       fsevents: 2.3.3
-      tsx: 4.23.15
+      tsx: 4.23.16
 
-  vitest@4.0.8(@types/node@26.6.11)(@vitest/ui@4.0.8)(tsx@4.23.15):
+  vitest@4.0.8(@types/node@26.6.11)(@vitest/ui@4.0.8)(tsx@4.23.16):
     dependencies:
       '@vitest/expect': 4.0.8
-      '@vitest/mocker': 4.0.8(vite@7.2.2(@types/node@26.6.11)(tsx@4.23.15))
+      '@vitest/mocker': 4.0.8(vite@7.2.2(@types/node@26.6.11)(tsx@4.23.16))
       '@vitest/pretty-format': 4.0.8
       '@vitest/runner': 4.0.8
       '@vitest/snapshot': 4.0.8
@@ -2363,7 +2363,7 @@ snapshots:
       tinyexec: 0.3.2
       tinyglobby: 0.2.15
       tinyrainbow: 3.0.3
-      vite: 7.2.2(@types/node@26.6.11)(tsx@4.23.15)
+      vite: 7.2.2(@types/node@26.6.11)(tsx@4.23.16)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 26.6.11
